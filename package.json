@@ -1,0 +1,58 @@
+{
+  "name": "rewards-stock-monitor",
+  "version": "1.0.6",
+  "private": true,
+  "type": "module",
+  "author": "naminc",
+  "homepage": "https://naminc.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naminc/rewards-stock-monitor.git"
+  },
+  "bugs": "https://github.com/naminc/rewards-stock-monitor/issues",
+  "copyright": "© 2026 naminc",
+  "license": "MIT",
+  "packageManager": "pnpm@10.26.1",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "lint": "eslint .",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "test": "vitest run",
+    "build": "wxt build && wxt build -b edge",
+    "zip": "wxt zip && wxt zip -b edge",
+    "format": "prettier --write .",
+    "postinstall": "wxt prepare",
+    "icons": "node scripts/icons.mjs"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "eslint": "^10.17.0",
+    "jsdom": "^31.3.0",
+    "lucide-react": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.78.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5",
+    "zod": "^4.6.7"
+  }
+}
