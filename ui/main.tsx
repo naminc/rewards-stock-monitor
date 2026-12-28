@@ -20,6 +20,7 @@ import { Watch, Actions } from "./watch";
 import { Preferences } from "./settings";
 import { author, copyright, homepage, license } from "../package.json";
 import "./style.css";
+const version = chrome.runtime.getManifest().version;
 const pages = {
   overview: LayoutDashboard,
   watch: ListChecks,
@@ -79,6 +80,7 @@ function App() {
     <div className="brand">
       <img src="/logo.svg" alt="" />
       <strong>Rewards Stock Monitor</strong>
+      {popup && <span className="brand-version">v{version}</span>}
     </div>
   );
   const state = (
@@ -192,7 +194,7 @@ function App() {
               {brand}
               <h2>{t.tag}</h2>
               <p>
-                v{chrome.runtime.getManifest().version} · {copyright} ·{" "}
+                v{version} · {copyright} ·{" "}
                 <a
                   className="underline"
                   href="/LICENSE.txt"

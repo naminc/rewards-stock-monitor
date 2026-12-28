@@ -41,6 +41,13 @@ try {
     await page.screenshot({ path: "docs/screenshots/overview.png" });
   await page.goto(base + "/popup.html");
   await page.getByText("Your watchlist is empty").waitFor();
+  const version = await worker.evaluate(
+    () => chrome.runtime.getManifest().version,
+  );
+  assert.equal(
+    await page.locator("header .brand-version").innerText(),
+    "v" + version,
+  );
   if (screenshots)
     await page
       .locator(".popup")
