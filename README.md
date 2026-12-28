@@ -1,10 +1,17 @@
 # Rewards Stock Monitor
 
+[![Extension CI on main](https://github.com/naminc/rewards-stock-monitor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/naminc/rewards-stock-monitor/actions/workflows/ci.yml)
+[![Package version](https://img.shields.io/github/package-json/v/naminc/rewards-stock-monitor?label=version&color=047857)](CHANGELOG.md)
+[![Browsers: Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%7C%20Edge-2563eb)](#install-locally)
+[![Manifest V3](https://img.shields.io/badge/manifest-V3-475569)](#permissions-and-security)
+[![Languages: English and Vietnamese](https://img.shields.io/badge/languages-EN%20%7C%20VI-0f766e)](#dashboard-and-data)
+[![MIT license](https://img.shields.io/badge/license-MIT-047857)](LICENSE)
+
 **Never miss a restock.**
 
 A standalone Manifest V3 extension for desktop Chrome and Edge. Track Microsoft Rewards gift cards, digital codes and other fixed-cost rewards by option, compare point costs and receive alerts when a previously unavailable item returns. No developer backend, account, subscription, tracking or payment.
 
-**Version 1.0.6 · MIT · English and Vietnamese**
+**Download v1.0.6** · [Chrome ZIP](https://github.com/naminc/rewards-stock-monitor/releases/download/v1.0.6/rewards-stock-monitor-1.0.6-chrome.zip) · [Edge ZIP](https://github.com/naminc/rewards-stock-monitor/releases/download/v1.0.6/rewards-stock-monitor-1.0.6-edge.zip) · [Installation](#install-locally)
 
 Upgrading from an earlier version? Replace the unpacked files in the existing directory, click the extension's **Reload** button in the browser extension manager, reopen the dashboard and choose **Check all**. Keep the existing installation to preserve local data. Older activity rows do not change after a new check.
 
@@ -22,7 +29,9 @@ The screenshots show the built extension with a clean test profile. Point costs 
 
 ## Install locally
 
-Use the package matching your browser. Extract the ZIP to a permanent directory with `manifest.json` at its root, or use the build output directly.
+Choose the ZIP for your browser above or under **Assets** in [GitHub Releases](https://github.com/naminc/rewards-stock-monitor/releases). Each package contains a built extension. GitHub's **Source code** archives require a [local build](#develop-and-build).
+
+To verify your download, compare its SHA-256 hash with [SHA256SUMS.txt](https://github.com/naminc/rewards-stock-monitor/releases/download/v1.0.6/SHA256SUMS.txt). Extract the browser ZIP to a permanent directory with `manifest.json` at its root, or use the unpacked build directly.
 
 | Browser | Extension manager     | Unpacked build       | Archive in `.output/`                    |
 | ------- | --------------------- | -------------------- | ---------------------------------------- |
